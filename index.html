@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>EPILEPTIC CHRISTMAS 🟥🟪🟦🟩🟨🟧 | Elysium L2</title>
+  <meta name="description" content="Welcome to Epileptic Christmas. Normal people are not allowed. Playable arcade, live Meme Machine, and cursed holiday chaos on Elysium L2 ($HYPE)." />
+  <link rel="icon" type="image/jpeg" href="./assets/05_x_pfp.jpg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="crt-on safe-mode">
+
+  <!-- INTERACTIVE CLICKABLE CHRISTMAS LIGHTS STRING -->
+  <div id="lightsString" class="lights-string" aria-label="Interactive Christmas lights — click bulbs to pop"></div>
+
+  <!-- COMPACT RETRO INTERNET NAVIGATION -->
+  <header class="retro-nav">
+    <div class="retro-nav-inner">
+      <a href="#home" class="brand">
+        <img src="./assets/05_x_pfp.jpg" alt="Santa" class="brand-pfp" />
+        <div class="brand-txt">
+          <strong>EPILEPTIC CHRISTMAS</strong>
+          <span>ELYSIUM L2 · $HYPE 🟥🟪🟦🟩🟨🟧</span>
+        </div>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Main navigation">
+        <a href="#home">HOME</a>
+        <a href="#meme-machine">MEME MACHINE</a>
+        <a href="#chaos-gallery">CHAOS GALLERY</a>
+        <a href="#santa">SANTA</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+
+      <div class="nav-utils">
+        <button id="toggleStrobe" class="arc-btn wiggle-btn" type="button" aria-pressed="false">STROBE: <span id="strobeLabel">SAFE</span></button>
+        <button id="toggleAudio" class="arc-btn wiggle-btn" type="button" aria-pressed="true">SFX: <span id="audioLabel">ON</span></button>
+        <a href="https://x.com/EpilepticXmasEL" target="_blank" rel="noopener noreferrer" class="arc-btn arc-x wiggle-btn">𝕏</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOKEN CA BAR -->
+  <div class="ca-strip">
+    <span class="ca-pill">TOKEN CA:</span>
+    <code id="caText">DROPPING SOON — FOLLOW @EpilepticXmasEL</code>
+    <button id="copyCaBtn" class="mini-tape-btn wiggle-btn" type="button">COPY</button>
+  </div>
+
+  <!-- FOLLOW-AROUND BUDDY CHARACTER -->
+  <div id="elfBuddy" class="elf-buddy" title="Poke me!">
+    <div id="buddyBubble" class="buddy-bubble">psst... click the Christmas lights at the top 👀</div>
+    <button id="buddyClose" class="buddy-close" type="button" aria-label="Hide buddy">×</button>
+    <img src="./assets/player_scooter_tree.png" alt="Mini Scooter Tree Buddy" class="buddy-img" />
+  </div>
+
+  <!-- RETRO UNEXPECTED POPUP -->
+  <div id="retroPopup" class="retro-popup hidden" role="dialog" aria-live="polite">
+    <div class="retro-pop-bar">
+      <span id="retroPopTitle">⚠️ NORTH_POLE_HR.EXE</span>
+      <button id="retroPopClose" class="retro-pop-x" type="button">✕</button>
+    </div>
+    <div class="retro-pop-body">
+      <p id="retroPopMsg">Santa has requested 400 bags of shredded cheese immediately.</p>
+      <div class="retro-pop-btns">
+        <button id="retroPopOk" class="mini-tape-btn wiggle-btn" type="button">SEND MORE NOG 🟩</button>
+        <button id="retroPopAlt" class="mini-tape-btn wiggle-btn" type="button">IGNORE HR</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="arcade-floor">
+
+    <!-- =========================================================
+         1. HOME: HERO + FALLING ORNAMENTS + PLAYABLE ARCADE
+         ========================================================= -->
+    <section id="home" class="landing-hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+
+      <!-- CLICKABLE HANGING ORNAMENTS (DROP WITH GRAVITY WHEN CLICKED!) -->
+      <div id="ornamentRack" class="ornament-rack" aria-label="Clickable falling ornaments">
+        <button class="ornament orn-r" data-msg="🟥 RED CANDLE SMASHED!" type="button" title="Click to drop!"></button>
+        <button class="ornament orn-g" data-msg="🟩 GREEN DECEMBER CONFIRMED!" type="button" title="Click to drop!"></button>
+        <button class="ornament orn-p" data-msg="🟪 SANTA HASN'T SLEPT SINCE 2012" type="button" title="Click to drop!"></button>
+        <button class="ornament orn-y" data-msg="🟨 SHREDDED CHEESE ACQUIRED" type="button" title="Click to drop!"></button>
+        <button class="ornament orn-b" data-msg="🟦 100MS ELYSIUM BLOCK!" type="button" title="Click to drop!"></button>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-stickers-left" aria-hidden="true">
+          <img src="./assets/12_high_brightness_poster.jpg" alt="" class="sticker s1" />
+          <img src="./assets/01_reindeer_3am_bodega.jpg" alt="" class="sticker s2" />
+        </div>
+
+        <div class="hero-center-box">
+          <div class="hero-squares" aria-hidden="true">
+            <span class="hq r"></span><span class="hq p"></span><span class="hq b"></span>
+            <span class="hq g"></span><span class="hq y"></span><span class="hq o"></span>
+          </div>
+          <div class="hero-kicker">WELCOME TO EPILEPTIC CHRISTMAS · NORMAL PEOPLE ARE NOT ALLOWED</div>
+          <h1 class="landing-title">
+            EPILEPTIC<br /><span>CHRISTMAS</span>
+          </h1>
+          <p class="landing-sub">
+            Click the lights. Drop the ornaments. Make cursed memes. Outrun HR Cherubs on <strong>Elysium L2 ($HYPE)</strong>.
+          </p>
+          <div class="landing-ctas">
+            <a href="#arcade-game" class="arc-cta arc-cta-rainbow wiggle-btn">PLAY AISLE 7 OVERDRIVE 🛴⚡</a>
+            <a href="#meme-machine" class="arc-cta arc-cta-safe wiggle-btn">OPEN MEME MACHINE 🎨</a>
+          </div>
+          <div id="secretToast" class="secret-toast hidden"></div>
+        </div>
+
+        <div class="hero-stickers-right" aria-hidden="true">
+          <img src="./assets/10_meme_december_24_bodega.jpg" alt="" class="sticker s3" />
+          <img src="./assets/11_christmas_evolution_meme.jpg" alt="" class="sticker s4" />
+        </div>
+      </div>
+
+      <!-- SCROLLING EPILEPTIC JPG STRIP -->
+      <div class="jpg-strip-wrap">
+        <div class="jpg-strip-track">
+          <img src="./assets/03_elysium_epileptic_santa.jpg" alt="Elysium Santa" class="strip-pic" />
+          <img src="./assets/12_high_brightness_poster.jpg" alt="Seizure Ahead" class="strip-pic" />
+          <img src="./assets/01_reindeer_3am_bodega.jpg" alt="3 AM Reindeer" class="strip-pic" />
+          <img src="./assets/02_christmas_tree_scooter.jpg" alt="Scooter Tree" class="strip-pic" />
+          <img src="./assets/11_christmas_evolution_meme.jpg" alt="Evolution" class="strip-pic" />
+          <img src="./assets/10_meme_december_24_bodega.jpg" alt="Dec 24 Meme" class="strip-pic" />
+          <img src="./assets/09_elysian_candlestick_cityscape.jpg" alt="Skyline" class="strip-pic" />
+          <img src="./assets/05_x_pfp.jpg" alt="PFP" class="strip-pic" />
+          <img src="./assets/03_elysium_epileptic_santa.jpg" alt="Elysium Santa" class="strip-pic" />
+          <img src="./assets/12_high_brightness_poster.jpg" alt="Seizure Ahead" class="strip-pic" />
+          <img src="./assets/01_reindeer_3am_bodega.jpg" alt="3 AM Reindeer" class="strip-pic" />
+          <img src="./assets/02_christmas_tree_scooter.jpg" alt="Scooter Tree" class="strip-pic" />
+          <img src="./assets/11_christmas_evolution_meme.jpg" alt="Evolution" class="strip-pic" />
+          <img src="./assets/10_meme_december_24_bodega.jpg" alt="Dec 24 Meme" class="strip-pic" />
+          <img src="./assets/09_elysian_candlestick_cityscape.jpg" alt="Skyline" class="strip-pic" />
+          <img src="./assets/05_x_pfp.jpg" alt="PFP" class="strip-pic" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAYABLE ARCADE CABINET -->
+    <section id="arcade-game" class="cabinet-wrap">
+      <div class="cabinet-bezel">
+        <div class="cabinet-top-sign">
+          <span class="blink-badge">1 PLAYER READY</span>
+          <h2>AISLE 7 OVERDRIVE</h2>
+          <span class="score-readout">BEST: <strong id="bestScoreEl">0</strong></span>
+        </div>
+
+        <div id="screenBox" class="screen-box">
+          <canvas id="gameCanvas" width="960" height="480"></canvas>
+          <div class="crt-scanlines" aria-hidden="true"></div>
+
+          <div class="game-hud">
+            <div class="hud-left">
+              <span class="hud-score">SCORE <strong id="scoreEl">0</strong></span>
+              <span class="hud-mult" id="multEl">x1</span>
+            </div>
+            <div class="hud-right">
+              <span class="nog-label">NOG OVERDRIVE</span>
+              <div class="nog-bar"><div id="nogFill" class="nog-fill"></div></div>
+            </div>
+          </div>
+
+          <div id="startOverlay" class="screen-overlay">
+            <div class="overlay-card">
+              <img src="./assets/player_scooter_tree.png" alt="Scooter Tree" class="start-sprite" />
+              <div class="over-tag">⚠️ HIGH BRIGHTNESS RECOMMENDED 🔆</div>
+              <h3>ESCAPE THE HR CHERUBS</h3>
+              <p>Dodge <strong>Red Candles</strong>, <strong>HR Cherubs</strong> &amp; <strong>Eggnog</strong>. Grab <strong>🟩 Candles</strong>, <strong>Cheese</strong> &amp; <strong>$HYPE</strong> for <strong>RAINBOW FEVER</strong>!</p>
+              <div class="start-btns">
+                <button id="startStrobeBtn" class="arc-cta arc-cta-rainbow wiggle-btn" type="button">PLAY STROBE MODE 🟥🟩</button>
+                <button id="startSafeBtn" class="arc-cta arc-cta-safe wiggle-btn" type="button">PLAY SAFE MODE 🎄</button>
+              </div>
+              <p class="controls-hint">SPACE / ↑ / TAP = Jump &amp; Double Jump · ↓ = Turbo Slam</p>
+            </div>
+          </div>
+
+          <div id="gameOverOverlay" class="screen-overlay hidden">
+            <div class="overlay-card over-dead">
+              <div class="over-tag red">LIQUIDATED IN AISLE 7</div>
+              <h3 id="deathTitle">HR CAUGHT THE TREE</h3>
+              <p id="deathQuote" class="death-quote"></p>
+              <div class="final-scores">
+                <div><span>SCORE</span><strong id="finalScoreEl">0</strong></div>
+                <div><span>BEST</span><strong id="finalBestEl">0</strong></div>
+              </div>
+              <div class="start-btns">
+                <button id="retryBtn" class="arc-cta arc-cta-rainbow wiggle-btn" type="button">RUN IT BACK ⚡</button>
+                <a id="shareXBtn" href="#" target="_blank" rel="noopener noreferrer" class="arc-cta arc-cta-safe wiggle-btn">FLEX ON 𝕏 🟥🟩</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-deck">
+          <button id="btnJump" class="joy-btn joy-green" type="button">▲ JUMP / DOUBLE JUMP</button>
+          <div class="deck-mid"><span class="sticker-note">SECRET: POP 5 LIGHT BULBS OR TYPE "NOG"</span></div>
+          <button id="btnSlam" class="joy-btn joy-pink" type="button">▼ TURBO SLAM</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. LIVE MEME MACHINE (MAKE & DOWNLOAD CUSTOM MEMES!)
+         ========================================================= -->
+    <section id="meme-machine" class="machine-section">
+      <div class="cart-banner">
+        <h2>MEME MACHINE // COOK CUSTOM RAID MEMES</h2>
+        <span>PICK TEMPLATE · TYPE CAPTION · DEEP-FRY · DOWNLOAD PNG</span>
+      </div>
+
+      <div class="machine-grid">
+        <div class="machine-preview-box">
+          <canvas id="memeCanvas" width="720" height="720"></canvas>
+        </div>
+
+        <div class="machine-controls">
+          <div class="mc-group">
+            <label class="mc-label">1. PICK BASE ART</label>
+            <div class="tpl-grid" id="tplGrid">
+              <button class="tpl-btn active" data-src="./assets/01_reindeer_3am_bodega.jpg" type="button"><img src="./assets/01_reindeer_3am_bodega.jpg" alt="Reindeer" /></button>
+              <button class="tpl-btn" data-src="./assets/02_christmas_tree_scooter.jpg" type="button"><img src="./assets/02_christmas_tree_scooter.jpg" alt="Scooter Tree" /></button>
+              <button class="tpl-btn" data-src="./assets/03_elysium_epileptic_santa.jpg" type="button"><img src="./assets/03_elysium_epileptic_santa.jpg" alt="Throne Santa" /></button>
+              <button class="tpl-btn" data-src="./assets/05_x_pfp.jpg" type="button"><img src="./assets/05_x_pfp.jpg" alt="Santa PFP" /></button>
+              <button class="tpl-btn" data-src="./assets/09_elysian_candlestick_cityscape.jpg" type="button"><img src="./assets/09_elysian_candlestick_cityscape.jpg" alt="Cityscape" /></button>
+            </div>
+          </div>
+
+          <div class="mc-group">
+            <label class="mc-label" for="memeTopInput">2. TOP CAPTION</label>
+            <input id="memeTopInput" type="text" class="mc-input" value="ME ON DECEMBER 24TH" maxlength="65" />
+          </div>
+
+          <div class="mc-group">
+            <label class="mc-label" for="memeBotInput">3. BOTTOM CAPTION</label>
+            <input id="memeBotInput" type="text" class="mc-input" value="MANIFESTING GREEN CANDLES ON ELYSIUM" maxlength="65" />
+          </div>
+
+          <div class="mc-group">
+            <label class="mc-label">4. STYLE &amp; CHAOS</label>
+            <div class="mc-toggles">
+              <button id="memeStyleBtn" class="mini-tape-btn wiggle-btn" type="button">STYLE: IMPACT</button>
+              <button id="memeFryBtn" class="mini-tape-btn wiggle-btn" type="button">DEEP FRY: OFF</button>
+              <button id="memeRandBtn" class="mini-tape-btn wiggle-btn" type="button">RANDOM CAPTION 🎲</button>
+            </div>
+          </div>
+
+          <button id="memeDownloadBtn" class="arc-cta arc-cta-rainbow wiggle-btn" type="button">DOWNLOAD MEME PNG ⬇</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SANTA'S CHAOS ROOM: MYSTERY PRESENT + MICROWAVE + TV
+         ========================================================= -->
+    <section id="santa" class="santa-section">
+      <div class="cart-banner banner-green">
+        <h2>SANTA'S BACKROOM // TOUCH EVERYTHING</h2>
+        <span>MYSTERY PRESENT · GINGERBREAD MICROWAVE · PIRATED CABLE TV</span>
+      </div>
+
+      <div class="santa-trio">
+        <!-- CLICKABLE WRAPPED PRESENT -->
+        <div class="appliance-card present-box">
+          <div class="app-head">
+            <span class="tape-label">SUSPICIOUS PACKAGE</span>
+            <h3>OPEN THE MYSTERY PRESENT</h3>
+          </div>
+          <button id="presentBtn" class="present-stage wiggle-btn" type="button" aria-label="Open mystery present">
+            <span id="presentIcon" class="present-emoji">🎁</span>
+            <span id="presentHint" class="present-hint">TAP TO UNWRAP</span>
+          </button>
+          <p id="presentReward" class="micro-result">Warning: Contains unverified Elysium holiday contraband.</p>
+        </div>
+
+        <!-- SANTA'S BREAKROOM MICROWAVE -->
+        <div class="appliance-card microwave-box">
+          <div class="app-head">
+            <span class="tape-label">BREAKROOM APPLIANCE</span>
+            <h3>MICROWAVE GINGERBREAD HOUSE</h3>
+          </div>
+          <div class="micro-body">
+            <div id="microWindow" class="micro-window">
+              <div id="gingerHouse" class="ginger-house">🏠</div>
+            </div>
+            <div class="micro-panel">
+              <div id="microTimer" class="micro-timer">00:30</div>
+              <button id="microBtn" class="arc-cta arc-cta-rainbow wiggle-btn" type="button">NUKE IT ⚡</button>
+              <p id="microResult" class="micro-result">Santa is staring intensely with chrome visor shades on.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PIRATED CRT TV -->
+        <div class="appliance-card crt-box">
+          <div class="app-head">
+            <span class="tape-label">PIRATED CABLE BOX // HIGGSFIELD AI</span>
+            <h3>NORTH POLE TV (4 CHANNELS)</h3>
+          </div>
+          <div class="tv-frame">
+            <img id="tvImg" src="./assets/08_epileptic_elysium_flash.gif" alt="TV Feed" class="tv-media hidden" />
+            <video id="tvVideo" class="tv-media" autoplay muted loop playsinline controls preload="metadata">
+              <source src="./assets/16_higgsfield_santa_crashzoom.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="tv-channels">
+            <button class="ch-btn active" data-ch="higgs-mp4" type="button">CH 01: HIGGSFIELD</button>
+            <button class="ch-btn" data-ch="flash-gif" type="button">CH 02: 6-COLOR</button>
+            <button class="ch-btn" data-ch="bodega-mp4" type="button">CH 03: 3AM CAM</button>
+            <button class="ch-btn" data-ch="aisle7-mp4" type="button">CH 04: AISLE 7</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. CHAOS GALLERY (9 CURSED CARTRIDGES)
+         ========================================================= -->
+    <section id="chaos-gallery" class="cart-section">
+      <div class="cart-banner">
+        <h2>CHAOS GALLERY // STEAL THESE FOR 𝕏</h2>
+        <span>CLICK TO ZOOM · DOWNLOAD · COPY RAID CAPTION</span>
+      </div>
+
+      <div class="cart-grid">
+        <article class="cart-card cart-red" data-caption="me on december 24th running on two monster energies and pure seasonal psychosis 🟥🟩">
+          <div class="cart-top"><span>JPG #01 // DEC_24.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/10_meme_december_24_bodega.jpg" alt="December 24 Meme" loading="lazy" />
+          <div class="cart-foot">
+            <strong>DECEMBER 24TH PSYCHOSIS</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/10_meme_december_24_bodega.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-green" data-caption="christmas evolution on elysium L2 🟥🟪🟦🟩🟨🟧">
+          <div class="cart-top"><span>JPG #02 // EVOLUTION.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/11_christmas_evolution_meme.jpg" alt="Evolution Meme" loading="lazy" />
+          <div class="cart-foot">
+            <strong>CHRISTMAS EVOLUTION</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/11_christmas_evolution_meme.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-purple" data-caption="Seizure ahead, approach with caution! 😵‍💫 High brightness recommended 🔆 🟥🟪🟦🟩🟨🟧">
+          <div class="cart-top"><span>JPG #03 // SEIZURE.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/12_high_brightness_poster.jpg" alt="High Brightness Poster" loading="lazy" />
+          <div class="cart-foot">
+            <strong>HIGH BRIGHTNESS POSTER</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/12_high_brightness_poster.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-yellow" data-caption="santa hasn't slept since november. manifesting a green december on elysium 🟩🟥">
+          <div class="cart-top"><span>JPG #04 // THRONE.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/03_elysium_epileptic_santa.jpg" alt="Elysium Santa" loading="lazy" />
+          <div class="cart-foot">
+            <strong>THE 🟥🟩 PROPHECY</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/03_elysium_epileptic_santa.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-blue" data-caption="santa microwaving a gingerbread house while the PS2 elf eats shredded cheese is normal december behavior">
+          <div class="cart-top"><span>JPG #05 // BODEGA.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/01_reindeer_3am_bodega.jpg" alt="3AM Bodega Reindeer" loading="lazy" />
+          <div class="cart-foot">
+            <strong>3:14 AM UNION BREAK</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/01_reindeer_3am_bodega.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-orange" data-caption="when the pre-workout hits during the walmart tinsel run 🎄⚡">
+          <div class="cart-top"><span>JPG #06 // AISLE7.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/02_christmas_tree_scooter.jpg" alt="Scooter Tree" loading="lazy" />
+          <div class="cart-foot">
+            <strong>THE TREE HAS VELOCITY</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/02_christmas_tree_scooter.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-red" data-caption="gm 🟥🟪🟦🟩🟨🟧 green candles over the elysian skyline 🟩">
+          <div class="cart-top"><span>JPG #07 // SKYLINE.JPG</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/09_elysian_candlestick_cityscape.jpg" alt="Skyline" loading="lazy" />
+          <div class="cart-foot">
+            <strong>ELYSIAN CANDLE SKYLINE</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/09_elysian_candlestick_cityscape.jpg" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-green" data-caption="flashing lights, we're on the rise. red and green, we hypnotize. 🟥🟩">
+          <div class="cart-top"><span>GIF #08 // STROBE.GIF</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/04_epileptic_santa_strobe.gif" alt="Santa Strobe" loading="lazy" />
+          <div class="cart-foot">
+            <strong>CANDLE FLIP STROBE</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/04_epileptic_santa_strobe.gif" download class="mini-tape-btn">SAVE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="cart-card cart-purple" data-caption="Seizure ahead, approach with caution! 😵‍💫 High brightness recommended 🔆 $🟥🟩 🟥🟪🟦🟩🟨🟧">
+          <div class="cart-top"><span>VID #09 // FLASH.MP4</span><button class="cart-zoom" type="button">⤢</button></div>
+          <img src="./assets/08_epileptic_elysium_flash.gif" alt="6-Color Flash" loading="lazy" />
+          <div class="cart-foot">
+            <strong>TREE → $HYPE → ELYSIUM</strong>
+            <div class="cart-btns">
+              <button class="mini-tape-btn copy-cap" type="button">COPY CAPTION</button>
+              <a href="./assets/07_epileptic_elysium_flash.mp4" download class="mini-tape-btn">HD MP4</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ABOUT (MANIFESTO + ELYSIUM L2 LORE)
+         ========================================================= -->
+    <section id="about" class="about-box">
+      <div class="about-inner">
+        <span class="tape-label">MANIFESTO // READ AT YOUR OWN RISK</span>
+        <h2>WHAT IS EPILEPTIC CHRISTMAS?</h2>
+        <p>
+          Normal Christmas is polite sweaters, stock-photo snowmen, and corporate holiday emails.
+          <strong>Epileptic Christmas</strong> is what happens when Santa hasn’t slept in 14 years, reindeer are having existential breakdowns in 3 AM bodegas, Christmas trees steal mobility scooters, and red &amp; green candles (`🟥🟩`) collide on <strong>Kinetiq’s Hyperliquid Elysium L2 ($HYPE)</strong>.
+        </p>
+        <div class="about-pills">
+          <span>CHAIN: ELYSIUM L2</span>
+          <span>QUOTE: $HYPE</span>
+          <span>LAUNCHPAD: MONTRA</span>
+          <span>OFFICIAL X: @EpilepticXmasEL</span>
+        </div>
+        <button id="secretDoorBtn" class="mini-tape-btn wiggle-btn" type="button">DO NOT PRESS THIS BUTTON</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="arcade-footer">
+    <p><strong>WELCOME TO EPILEPTIC CHRISTMAS 🟥🟪🟦🟩🟨🟧</strong> · NORMAL PEOPLE ARE NOT ALLOWED · <a href="https://x.com/EpilepticXmasEL" target="_blank" rel="noopener noreferrer">@EpilepticXmasEL</a></p>
+    <p class="disclaimer">Internet meme culture experiment on Elysium L2. Zero financial advice. Mind the brightness if sensitive to flashing lights.</p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="lightbox-close" type="button">✕</button>
+    <img id="lightboxImg" src="" alt="Preview" class="lightbox-img" />
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
